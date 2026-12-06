@@ -1,6 +1,10 @@
 # COGENTIX
 
-**Five Leaks, One Plan** is Team ASTRA’s interactive data storytelling prototype for a Carrefour UAE retail case study. It traces five sources of gross-profit leakage and turns the findings into a prioritized improvement plan.
+**Five Leaks, One Plan** is Team ASTRA’s interactive data storytelling prototype for a Carrefour UAE retail case study.
+
+## About the project
+
+COGENTIX explores how Carrefour UAE could improve gross profit across its existing retail operations. The case study follows five sources of profit leakage, shows the evidence behind each finding, and connects the findings to a 90-day pilot and a 12-month roadmap. Readers can adjust the scenario assumptions to see how they affect the estimated gains.
 
 ## Explore the dashboard
 
